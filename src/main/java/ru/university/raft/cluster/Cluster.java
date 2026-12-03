@@ -49,6 +49,13 @@ public class Cluster {
 		return nodes;
 	}
 
+	public void isolateNode(int id) {
+		network.isolate_node(id);
+	}
+	public void restoreNode(int id) {
+		network.remove_isolation(id);
+	}
+
 	public RaftNode getLeader() {
 		for (RaftNode node : nodes) {
 			if (node.getState() == NodeState.LEADER) {
