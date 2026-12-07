@@ -1,2 +1,13 @@
+# Maven: результаты сборки
+target/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
 .claude/
 claude-raft-implementation/
